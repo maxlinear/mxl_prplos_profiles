@@ -13,7 +13,7 @@ feeds:
   - name: intel_x86
     uri: https://github.com/maxlinear/feed_target_x86.git
     tracking_branch:  updk_9.2.12
-    revision: 5eb05883673704d828d64ff1a0327c2a5e94feb2
+    revision: 1b5bffe9386f43e4a01e0ba3724ba183621b724b
   - name: rootfs
     uri: https://github.com/maxlinear/rootfs.git
     tracking_branch:  updk_9.2.12_dev
@@ -41,7 +41,7 @@ feeds:
   - name: opensource_apps_prpl
     uri: https://github.com/maxlinear/feed_opensource_apps_prpl.git
     tracking_branch:  updk_9.2.12
-    revision: 6ea0c4589bf65cf01e7355a7ecb3d2f5307e7c92
+    revision: 04259c7816d674f47ef525293ddfc4c9492d5a4c
   - name: packet_learn
     uri: https://github.com/maxlinear/feed_packet_learn.git
     tracking_branch:  updk_9.2.12
